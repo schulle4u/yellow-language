@@ -1,12 +1,12 @@
 # Language 1.0.5
 
-Översättningar för din webbplats. Tillägg för Yellow. Utvecklad av Anna Svensson.
+Översättningar för din webbplats. Tillägg för Yellow. Utvecklad av Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
 ## Hur man installerar ett tillägg
 
-[Ladda ner ZIP-filen](https://github.com/annaesvensson/yellow-language/raw/main/downloads/swedish.zip) och kopiera den till din `system/extensions` mapp. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
+[Ladda ner ZIP-filen](https://github.com/schulle4u/yellow-language/raw/main/downloads/swedish.zip) och kopiera den till din `system/extensions` mapp. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
 
 ## Hur man gör en översättning
 

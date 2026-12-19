@@ -1,12 +1,12 @@
 # Language 1.0.5
 
-Translations for your website. Extension for Yellow. Developed by Anna Svensson.
+Translations for your website. Extension for Yellow. Developed by Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
 ## How to install an extension
 
-[Download ZIP file](https://github.com/annaesvensson/yellow-language/raw/main/downloads/english.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
+[Download ZIP file](https://github.com/schulle4u/yellow-language/raw/main/downloads/english.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
 ## How to make a translation
 

@@ -1,12 +1,12 @@
 # Language 1.0.5
 
-Übersetzungen für deine Webseite. Erweiterung für Yellow. Entwickelt von Anna Svensson.
+Übersetzungen für deine Webseite. Erweiterung für Yellow. Entwickelt von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
 ## Wie man eine Erweiterung installiert
 
-[ZIP-Datei herunterladen](https://github.com/annaesvensson/yellow-language/raw/main/downloads/german.zip) und in dein `system/extensions`-Verzeichnis kopieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
+[ZIP-Datei herunterladen](https://github.com/schulle4u/yellow-language/raw/main/downloads/german.zip) und in dein `system/extensions`-Verzeichnis kopieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
 
 ## Wie man eine Übersetzung erstellt
 
